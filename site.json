@@ -1,0 +1,10 @@
+{
+  "description": "Helps Indian pest-control technicians inspect for termites by voice, assess zone risks, and share clear, spoken reports with homeowners and farmers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

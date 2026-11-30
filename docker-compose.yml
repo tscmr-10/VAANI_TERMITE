@@ -1,0 +1,9 @@
+services:
+  voice-termite-inspector:
+    build: .
+    container_name: voice-termite-inspector
+    env_file:
+      - .env.example
+    ports:
+      - "${PORT:-8080}:80"
+    restart: unless-stopped
