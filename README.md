@@ -1,13 +1,11 @@
-# Figma Make and Code Layers files
+Run with Docker
+git clone https://github.com/<your-username>/VAANI_TERMITE.git
+cd VAANI_TERMITE
+docker compose up --build
+Open http://localhost:8080
 
-This directory contains scripts, configuration, and generated files that Figma
-Make and Code Layers use to install dependencies, run your app, build previews,
-and publish your site.
-
-Commit this directory to your repository so Figma Make and Code Layers can reuse
-it the next time this repository is imported and start your preview server right
-away, without setting up the project from scratch.
-
-To learn more about these files, see
-[Use Git with Figma Make and code layers](https://help.figma.com/hc/en-us/articles/44220165255063-Use-Git-with-Figma-Make-and-code-layers#h_01M5X47F86RN1RW0F8565KZHB8)
-in the Figma Help Center.
+Port is configurable via PORT in .env.example (default 8080).
+No API keys needed. Voice input/output uses the browser's Web Speech API (use Chrome or Edge; microphone works on localhost).
+Run without Docker
+pnpm install
+pnpm dev     # http://localhost:8443
