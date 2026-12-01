@@ -1,7 +1,7 @@
 ## Run with Docker
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/VAANI_TERMITE.git
+git clone https://github.com/tscmr-10/VAANI_TERMITE.git
 cd VAANI_TERMITE
 docker compose up --build
 ```
